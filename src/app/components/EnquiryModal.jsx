@@ -148,7 +148,7 @@ export default function EnquiryModal({ config, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-[9999999] flex items-center justify-center overflow-y-auto bg-black/70 px-4 py-8"
+      className="fixed popupmodalform inset-0 z-[9999999] flex items-center justify-center overflow-y-auto bg-black/70 px-4 py-8"
       onMouseDown={(e) => {
         if (!panelRef.current?.contains(e.target)) onClose();
       }}
@@ -158,14 +158,15 @@ export default function EnquiryModal({ config, onClose }) {
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="relative w-full max-w-2xl rounded-2xl bg-[#004852] p-6 sm:p-9 shadow-2xl"
+        className="relative  popupmodalfields w-full max-w-2xl rounded-2xl bg-[#004852] p-6 sm:p-9 shadow-2xl"
       >
         {/* Close */}
+
         <button
           type="button"
           onClick={onClose}
           aria-label="Close"
-          className="absolute -top-3 -right-3 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-[#EDE8D0] text-[#004852] shadow-md transition hover:bg-white"
+          className="absolute closebuttonpopup -top-3 -right-3 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-[#EDE8D0] text-[#004852] shadow-md transition hover:bg-white"
         >
           <svg
             width="16"
@@ -305,8 +306,7 @@ export default function EnquiryModal({ config, onClose }) {
 
           {project ? (
             <p className="text-xs uppercase tracking-wide text-[#EDE8D0]/70">
-              Project:{" "}
-              <span className="text-[#EDE8D0]">{project}</span>
+              Project: <span className="text-[#EDE8D0]">{project}</span>
             </p>
           ) : null}
 

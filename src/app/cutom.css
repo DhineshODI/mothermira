@@ -141,8 +141,8 @@ html.has-scroll-dragging {
     max-width: 100%;
     padding-left: 1.5rem;
     padding-right: 1.5rem;
-    padding-left: 0.5rem;
-    padding-right: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 }
 
@@ -1142,6 +1142,38 @@ background-color: #ede8d0; */
   line-height: 100%;
 }
 
+.contactpageee.contactformsections .react-international-phone-country-selector {
+  height: 60px !important;
+  font-size: 17px !important;
+  font-family: Neue Haas Grotesk normal semibold !important;
+  align-items: center !important;
+  border-radius: 10px !important;
+  padding-left: 10px !important;
+  display: flex;
+}
+
+.contactpageee.contactformsections .react-international-phone-flag-emoji {
+  width: var(--react-international-phone-flag-width, 30px);
+  height: var(--react-international-phone-flag-height, 30px);
+}
+
+.contactpageee.contactformsections .react-international-phone-input {
+  font-size: 17px;
+}
+
+.contactpageee.contactformsections
+  .mm-phone--light
+  .react-international-phone-input-container {
+  background: #fff;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.contactpageee.contactformsections .react-international-phone-input {
+  color: #1f2933 !important;
+  font-weight: 300;
+}
+
 @media (max-width: 1900px) and (min-width: 1800px) {
   /* fonts-style */
 
@@ -1456,6 +1488,10 @@ background-color: #ede8d0; */
 
   .aboutsectionbanner {
     min-height: 785px;
+  }
+
+  .contactusbanner.aboutsectionbanner {
+    min-height: 700px;
   }
 
   .aboumiraaboutsection {
@@ -1875,6 +1911,16 @@ background-color: #ede8d0; */
   .homeownerstext {
     letter-spacing: 1px;
   }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 50px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 25px);
+    height: var(--react-international-phone-flag-height, 25px);
+  }
 }
 
 @media (max-width: 1400px) and (min-width: 1250px) {
@@ -2273,6 +2319,16 @@ background-color: #ede8d0; */
 
   .homeownerstext {
     letter-spacing: 1px;
+  }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 47px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 20px);
+    height: var(--react-international-phone-flag-height, 20px);
   }
 }
 
@@ -2713,6 +2769,16 @@ background-color: #ede8d0; */
 
   .homeownerstext {
     letter-spacing: 1px;
+  }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 47px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 20px);
+    height: var(--react-international-phone-flag-height, 20px);
   }
 }
 
@@ -3332,6 +3398,16 @@ background-color: #ede8d0; */
   .tesimonialslidersection .w-11.h-11 {
     width: 30px;
     height: 30px;
+  }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 47px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 20px);
+    height: var(--react-international-phone-flag-height, 20px);
   }
 }
 
@@ -4004,6 +4080,16 @@ background-color: #ede8d0; */
   .tesimonialslidersection .w-11.h-11 {
     width: 30px;
     height: 30px;
+  }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 47px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 20px);
+    height: var(--react-international-phone-flag-height, 20px);
   }
 }
 
@@ -4810,6 +4896,16 @@ background-color: #ede8d0; */
     justify-content: center;
     margin-bottom: 35px;
   }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 47px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 20px);
+    height: var(--react-international-phone-flag-height, 20px);
+  }
 }
 
 @media (max-width: 768px) and (min-width: 640px) {
@@ -5209,7 +5305,7 @@ background-color: #ede8d0; */
   .projecthomebannersec {
     background-position: bottom;
     background-size: contain;
-    height: 650px;
+    height: 750px;
     padding-top: 20px !important;
     background-image: url("/images/home/newbgggtheprojectwind.jpg");
   }
@@ -6041,6 +6137,38 @@ background-color: #ede8d0; */
     justify-content: center;
     margin-bottom: 35px !important;
   }
+
+  .contactpageee.contactformsections
+    .react-international-phone-country-selector {
+    height: 40px !important;
+  }
+
+  .contactpageee.contactformsections .react-international-phone-flag-emoji {
+    width: var(--react-international-phone-flag-width, 20px);
+    height: var(--react-international-phone-flag-height, 20px);
+  }
+
+  .contactpageee.contactformsections .react-international-phone-input {
+    font-size: 15px;
+  }
+  .testimonialcontent {
+    scrollbar-width: thin;
+    scrollbar-color: #0c3835 #ced7d7;
+    overflow-y: auto;
+  }
+
+  .testimonialcontent::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .testimonialcontent::-webkit-scrollbar-track {
+    background: #ced7d7;
+  }
+
+  .testimonialcontent::-webkit-scrollbar-thumb {
+    background-color: #0c3835;
+    border-radius: 999px;
+  }
 }
 
 @media (max-width: 365px) {
@@ -6339,4 +6467,30 @@ legend .texttttcolr {
 .mm-phone--invalid .react-international-phone-input-container {
   box-shadow: 0 0 0 1px #ff6b6b;
   border-radius: var(--react-international-phone-border-radius);
+}
+
+.react-international-phone-input-container .react-international-phone-input {
+  color: #000 !important;
+}
+
+fieldset textarea {
+  color: #000 !important;
+}
+
+@media (max-width: 640px) {
+  .closebuttonpopup {
+    right: 3%;
+    top: 3%;
+  }
+
+  .popupmodalform {
+    padding: 20px;
+  }
+
+  .popupmodalform .popupmodalfields {
+    max-height: 600px;
+    overflow-y: scroll;
+    height: 600px;
+    overflow-x: hidden;
+  }
 }

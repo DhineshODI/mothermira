@@ -537,7 +537,6 @@ const StarRating = ({ rating = 5 }) => {
 //                 </Slider>
 //               </div>
 
-              
 //             </div>
 //           </div>
 //         </TextFadeUp>
@@ -682,7 +681,7 @@ export default function TestimonialSlider() {
     slidesToShow: 1,
     slidesToScroll: 1,
     arrows: false,
-    autoplay: true,
+    autoplay: false,
     autoplaySpeed: 2000,
   };
 

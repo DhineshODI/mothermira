@@ -93,7 +93,7 @@ export default function ContactPage() {
       </section>
 
       <section
-        className="bg-[#EDE8D0] py-16 px-6 md:px-12 lg:px-20 font-sans text-[#0f3d3e] contactformsections "
+        className="bg-[#EDE8D0] py-16 px-6 md:px-12 lg:px-20 font-sans text-[#0f3d3e] contactpageee contactformsections "
         id="enquirenow"
       >
         <div className="container max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -180,7 +180,11 @@ export default function ContactPage() {
           </div>
 
           {/* RIGHT COLUMN: Dark Form Card */}
-          <TextFadeUp delay={0.15} direction="left" className="contactactrightsideform">
+          <TextFadeUp
+            delay={0.15}
+            direction="left"
+            className="contactactrightsideform"
+          >
             <div className="bg-[#004852] p-8 md:p-10 rounded-3xl shadow-xl formsectioncontact">
               <ContactForm />
             </div>
