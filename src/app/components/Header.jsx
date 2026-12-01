@@ -91,7 +91,7 @@
 //           <TextFadeHorizontal direction="right" delay={0.8}>
 //             <nav className="hidden md:flex items-center gap-5 lg:gap-5">
 //               {navLinks.map((link) => {
-//                 const isActive = pathname === link.href;
+//                 const isActive = samePath(pathname, link.href);
 
 //                 return (
 //                   <Link
@@ -213,7 +213,7 @@
 //             </div>
 //             <div className="pt-4 space-y-4 menubaropennn">
 //               {navLinks.map((link) => {
-//                 const isActive = pathname === link.href;
+//                 const isActive = samePath(pathname, link.href);
 
 //                 return (
 //                   <motion.div
@@ -415,7 +415,7 @@
 //             // <TextFadeHorizontal direction="right" delay={0.8}>
 //             <nav className="hidden md:flex items-center gap-5 lg:gap-5">
 //               {navLinks.map((link) => {
-//                 const isActive = pathname === link.href;
+//                 const isActive = samePath(pathname, link.href);
 
 //                 return (
 //                   <Link
@@ -435,7 +435,7 @@
 //             // Subsequent pages or initial state pending: Direct render without animation wrapper
 //             <nav className="hidden md:flex items-center gap-5 lg:gap-5">
 //               {navLinks.map((link) => {
-//                 const isActive = pathname === link.href;
+//                 const isActive = samePath(pathname, link.href);
 
 //                 return (
 //                   <Link
@@ -538,7 +538,7 @@
 //             </div>
 //             <div className="pt-4 space-y-4 menubaropennn">
 //               {navLinks.map((link) => {
-//                 const isActive = pathname === link.href;
+//                 const isActive = samePath(pathname, link.href);
 
 //                 return (
 //                   <motion.div
@@ -583,6 +583,15 @@ export default function Header({ sec }) {
 
   const lastScrollY = useRef(0);
   const pathname = usePathname();
+
+  // The static export uses trailingSlash, so usePathname() returns
+  // "/contact-us/" while the nav links are written "/contact-us".
+  // Compare them with the trailing slash stripped, or no link ever
+  // matches and the active pill never appears on the live site.
+  const samePath = (a = "", b = "") => {
+    const trim = (p) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
+    return trim(a) === trim(b);
+  };
 
   const navLinks = [
     { name: "ABOUT US", href: "/aboutus" },
@@ -713,7 +722,7 @@ export default function Header({ sec }) {
           {/* DESKTOP NAVIGATION */}
           <nav className="hidden md:flex items-center gap-5 lg:gap-5">
             {navLinks.map((link) => {
-              const isActive = pathname === link.href;
+              const isActive = samePath(pathname, link.href);
               return (
                 <Link
                   key={link.name}
@@ -808,7 +817,7 @@ export default function Header({ sec }) {
             </div>
             <div className="pt-4 px-5 space-y-4 menubaropennn">
               {navLinksmobile.map((link) => {
-                const isActive = pathname === link.href;
+                const isActive = samePath(pathname, link.href);
                 return (
                   <motion.div
                     key={link.name}
