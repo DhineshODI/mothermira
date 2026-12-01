@@ -65,8 +65,11 @@ execSync("node scripts/fix-paths.mjs", { stdio: "inherit", cwd: root, env: proce
 if (existsSync(fileURLToPath(apiSrc))) {
   cpSync(fileURLToPath(apiSrc), fileURLToPath(new URL("api/", outDir)), {
     recursive: true,
+    // A developer's local config.php must never travel with the build: the
+    // server keeps its own, and shipping one would overwrite live credentials.
+    filter: (src) => !/[\\/](config\.php|.*\.log)$/.test(src),
   });
-  console.log("✓ api/ copied into out/api");
+  console.log("✓ api/ copied into out/api (config.php and logs excluded)");
 }
 
 console.log(
