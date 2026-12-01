@@ -79,7 +79,7 @@ export default function ContactPage() {
           <img
             src="/images/contactusbanner.jpg"
             alt="Talk to our team"
-            className="object-cover object-center"
+            className="w-full h-full object-cover object-center"
           />
         </div>
 

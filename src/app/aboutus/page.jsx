@@ -90,7 +90,11 @@ export default function AboutUs() {
       <Header sec={"nonetranpserant"} />
       <section className="headertop aboutsectionbanner relative w-full min-h-[800px] max-h-[800px] overflow-hidden flex flex-col items-center justify-between">
         <div className="absolute inset-0 -z-10 w-full h-full">
-          <img src="/images/aboutusbg.jpg" alt="Talk to our team" />
+          <img
+            src="/images/aboutusbg.jpg"
+            alt="Talk to our team"
+            className="w-full h-full object-cover object-center"
+          />
         </div>
 
         <div className="pt-5 sm:pt-5 text-center z-10 px-4">
@@ -105,7 +109,11 @@ export default function AboutUs() {
       <section className="relative w-full h-[1550px] py-16 sm:py-20 px-4 sm:px-6 flex flex-col items-center justify-start overflow-hidden aboumiraaboutsection">
         {/* 1. Master Layout Aerial Background Image */}
         <div className="absolute inset-0 -z-10 w-full h-full aboutmiraimagepositionn">
-          <img src="/images/aboumothermirasec.jpg" alt="" />
+          <img
+            src="/images/aboumothermirasec.jpg"
+            alt=""
+            className="w-full h-full object-cover object-center"
+          />
         </div>
 
         {/* 4. Content Area */}
@@ -158,6 +166,7 @@ export default function AboutUs() {
           <img
             src="/images/aboutsectionmission.jpg"
             alt="Mother Mira Vision Background"
+            className="w-full h-full object-cover object-center"
           />
         </div>
 
