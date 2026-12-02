@@ -102,7 +102,7 @@ export default function Ourprojects() {
 
             {/* Breadcrumb Navigation */}
             <nav className="flex items-center space-x-2">
-              <a link="/" className="text-[#FFFFFF80] paratext ">
+              <a href="/" className="text-[#FFFFFF80] paratext ">
                 Home
               </a>
               <span className="text-[#FFFFFF80] paratext">&gt;</span>

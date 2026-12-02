@@ -259,7 +259,7 @@ export default function ProjectDetailTheWind() {
                 Home
               </a>
               <span className="text-[#FFFFFF80] paratext">&gt;</span>
-              <a href="/" className="text-[#FFFFFF80] paratext ">
+              <a href="/ourprojects" className="text-[#FFFFFF80] paratext ">
                 Our Projects
               </a>
               <span className="text-[#FFFFFF80] paratext">&gt;</span>

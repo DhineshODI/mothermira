@@ -134,7 +134,7 @@ export default function Home() {
                 <span className="slimfontthin plusfont">+</span>
               </div>
 
-              <TextFadeHorizontal direction="right" delay={0.6}>
+              <TextFadeHorizontal direction="left" delay={0.6}>
                 <span
                   className="secondheading semibold"
                   style={{ lineHeight: "100%" }}
@@ -145,12 +145,34 @@ export default function Home() {
             </div>
 
             {/* Bottom Paragraph Description */}
-            <p className="builtontrustpara text-[#fff] brnone">
-              For over three decades, Mother Mira has grown through consistent
-              delivery, ethical <br /> practices, and strong planning,
-              developing reliable real estate assets that offer lasting value
-              and build <br /> enduring trust among customers.
-            </p>
+            <div className="flex justify-center">
+              <div className="newcontentttttwidth">
+                <p className="builtontrustpara text-[#fff] brnone">
+                  A Legacy of Trust. A Vision for Tomorrow.
+                </p>
+
+                <p className="builtontrustpara whitecolor mt-[15px] breakremove lefttttext">
+                  With a rich business legacy spanning over 35 years, the Mira
+                  Group has established a strong presence across multiple
+                  sectors, built on the foundations of trust, integrity, and
+                  excellence. Carrying forward this legacy, Mother Mira
+                  Industries Ltd. (MMIL) has ventured into premium real estate
+                  development with its prestigious flagship project, THE WIND,
+                  located at Kolapakkam, Chennai.
+                </p>
+
+                <p className="builtontrustpara whitecolor mt-[15px] breakremove lefttttext">
+                  Featuring 142 premium villas complemented by a world-class
+                  clubhouse and lifestyle amenities, THE WIND is thoughtfully
+                  designed to offer an exceptional living experience that blends
+                  contemporary architecture, elegant living spaces, comfort, and
+                  exclusivity. With an unwavering commitment to quality,
+                  innovation, and customer satisfaction, Mother Mira aspires to
+                  create landmark residential communities that redefine premium
+                  living and deliver lasting value for generations to come.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -211,7 +233,7 @@ export default function Home() {
               ))}
             </div>  */}
 
-          <div className="relative mt-10 space-y-0">
+          <div className="relative mt-10 space-y-0 motionnndivvvsection">
             {strengths.map((item, index) => (
               <motion.div
                 key={index}
@@ -374,10 +396,10 @@ export default function Home() {
             {specs.map((item, idx) => (
               <div key={idx}>
                 {/* <TextFadeUp delay={0.8}> */}
-                  <p className="blackcolor paratext ">{item.label}</p>
-                  <p className="builtontrustpara blackcolor uppercase boldfont">
-                    {item.value}
-                  </p>
+                <p className="blackcolor paratext ">{item.label}</p>
+                <p className="builtontrustpara blackcolor uppercase boldfont">
+                  {item.value}
+                </p>
                 {/* </TextFadeUp> */}
               </div>
             ))}

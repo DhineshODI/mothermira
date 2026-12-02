@@ -574,7 +574,7 @@ background-color: #ede8d0; */
   background-position: bottom;
   background-repeat: no-repeat;
   background-size: cover;
-  height: 1400px;
+  height: 1550px;
 }
 
 .builtttonalwayshome {
@@ -1172,6 +1172,18 @@ background-color: #ede8d0; */
 .contactpageee.contactformsections .react-international-phone-input {
   color: #1f2933 !important;
   font-weight: 300;
+}
+
+.newcontentttttwidth {
+  max-width: 1000px;
+}
+
+.lefttttext {
+  text-align: center;
+  font-size: 18px;
+  line-height: 24px;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
 @media (max-width: 1900px) and (min-width: 1800px) {
@@ -1787,7 +1799,8 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 1100px;
+    /* height: 1100px; */
+    height: 1250px;
   }
 
   .aboumiraaboutsection {
@@ -1920,6 +1933,17 @@ background-color: #ede8d0; */
   .contactpageee.contactformsections .react-international-phone-flag-emoji {
     width: var(--react-international-phone-flag-width, 25px);
     height: var(--react-international-phone-flag-height, 25px);
+  }
+  .newcontentttttwidth {
+    max-width: 1000px;
+  }
+
+  .lefttttext {
+    text-align: center;
+    font-size: 18px;
+    line-height: 24px;
+    padding-left: 5%;
+    padding-right: 5%;
   }
 }
 
@@ -2166,7 +2190,8 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 1100px;
+    /* height: 1100px; */
+    height: 1220px;
   }
 
   .aboumiraaboutsection {
@@ -2329,6 +2354,18 @@ background-color: #ede8d0; */
   .contactpageee.contactformsections .react-international-phone-flag-emoji {
     width: var(--react-international-phone-flag-width, 20px);
     height: var(--react-international-phone-flag-height, 20px);
+  }
+
+  .newcontentttttwidth {
+    max-width: 1000px;
+  }
+
+  .lefttttext {
+    text-align: center;
+    font-size: 18px;
+    line-height: 24px;
+    padding-left: 5%;
+    padding-right: 5%;
   }
 }
 
@@ -2577,7 +2614,7 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 1100px;
+    height: 1240px;
   }
 
   .aboumiraaboutsection {
@@ -2779,6 +2816,18 @@ background-color: #ede8d0; */
   .contactpageee.contactformsections .react-international-phone-flag-emoji {
     width: var(--react-international-phone-flag-width, 20px);
     height: var(--react-international-phone-flag-height, 20px);
+  }
+
+  .newcontentttttwidth {
+    max-width: 1000px;
+  }
+
+  .lefttttext {
+    text-align: center;
+    font-size: 18px;
+    line-height: 24px;
+    padding-left: 5%;
+    padding-right: 5%;
   }
 }
 
@@ -3058,7 +3107,8 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 900px;
+    /* height: 900px; */
+    height: 1100px;
   }
 
   .aboumiraaboutsection {
@@ -3409,6 +3459,18 @@ background-color: #ede8d0; */
     width: var(--react-international-phone-flag-width, 20px);
     height: var(--react-international-phone-flag-height, 20px);
   }
+
+  .newcontentttttwidth {
+    max-width: 1000px;
+  }
+
+  .lefttttext {
+    text-align: center;
+    font-size: 18px;
+    line-height: 24px;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
 }
 
 @media (max-width: 1099px) and (min-width: 1024px) {
@@ -3705,7 +3767,7 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 900px;
+    height: 1100px;
   }
 
   .aboumiraaboutsection {
@@ -4091,6 +4153,18 @@ background-color: #ede8d0; */
     width: var(--react-international-phone-flag-width, 20px);
     height: var(--react-international-phone-flag-height, 20px);
   }
+
+  .newcontentttttwidth {
+    max-width: 1000px;
+  }
+
+  .lefttttext {
+    text-align: center;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: 16px;
+    line-height: 22px;
+  }
 }
 
 @media (max-width: 768px) and (min-width: 600px) {
@@ -4451,7 +4525,7 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 800px;
+    height: 1070px;
   }
 
   .aboumiraaboutsection {
@@ -4972,6 +5046,7 @@ background-color: #ede8d0; */
 
   .keyssectionbg .group {
     margin-bottom: 30px;
+    margin-bottom: 15px;
   }
 
   .testimonialcontent {
@@ -4997,6 +5072,15 @@ background-color: #ede8d0; */
   .ietemratingggg p {
     font-size: 17px;
   }
+
+  .mobileoptimstats {
+    width: 45%;
+  }
+
+    .mobileoptimstats .paratext { 
+    font-size: 12px;
+    line-height: 15px;
+    }
 
   .ietemratingggg .w-7 {
     width: 20px;
@@ -5378,6 +5462,7 @@ background-color: #ede8d0; */
   .keystrengthsection {
     gap: 15px;
     padding-bottom: 30px;
+    padding-bottom: 10px;
     padding-left: 0;
     padding-right: 0;
     flex-direction: column;
@@ -5416,7 +5501,7 @@ background-color: #ede8d0; */
   }
 
   .buildontrusthomepage {
-    height: 600px;
+    height: 1000px;
   }
 
   .aboumiraaboutsection {
@@ -5687,7 +5772,7 @@ background-color: #ede8d0; */
     background-position: bottom;
     background-repeat: no-repeat;
     background-size: contain;
-    height: 850px;
+    height: 866px;
   }
 
   .imagetestisection2 {
@@ -5759,7 +5844,7 @@ background-color: #ede8d0; */
   .statscolumnss {
     flex-flow: wrap;
     justify-content: center;
-    gap: 10px 6%;
+    gap: 10px;
     width: 100%;
     display: flex;
     position: relative;
@@ -6074,21 +6159,26 @@ background-color: #ede8d0; */
   }
 
   .keyssectionbg .sticky:nth-of-type(1) {
-    top: 148px !important;
+    /* top: 148px !important; */
+    top: 50px !important;
+    position: unset;
   }
 
   .keyssectionbg .sticky:nth-of-type(2) {
     top: 95px !important;
     top: 170px !important;
+    position: unset;
   }
 
   .keyssectionbg .sticky:nth-of-type(3) {
     top: 108px !important;
     top: 192px !important;
+    position: unset;
   }
 
   .keyssectionbg .sticky:last-child {
     top: 118px !important;
+    position: unset;
   }
 
   .keyssectionbg .sticky:last-child .paddingrightandleft {
@@ -6168,6 +6258,27 @@ background-color: #ede8d0; */
   .testimonialcontent::-webkit-scrollbar-thumb {
     background-color: #0c3835;
     border-radius: 999px;
+  }
+
+  .newcontentttttwidth {
+    max-width: 1000px;
+  }
+
+  .lefttttext {
+    text-align: center;
+    padding-left: 3%;
+    padding-right: 3%;
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  .slimfontthin.plusfont {
+    position: absolute;
+    left: 88px;
+  }
+
+  .motionnndivvvsection {
+    position: unset;
   }
 }
 

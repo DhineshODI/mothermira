@@ -117,7 +117,7 @@ export default function ProjectDetailIntro() {
           {/* Right Area: Stats Column */}
           <div className="lg:col-span-4 grid grid-cols-2 lg:flex lg:flex-col justify-center gap-x-2 sm:gap-x-4 gap-y-6 lg:space-y-5 lg:pl-8 statscolumnss">
             {stats.map((stat, index) => (
-              <TextFadeRight key={index} delay={index * 0.15}>
+              <TextFadeRight key={index} delay={index * 0.15} className="mobileoptimstats">
                 <div className="border-b-0 lg:border-b border-[#004852]/15 pb-0 lg:pb-5">
                   <div className="flex flex-wrap items-baseline gap-x-1">
                     <span className="semibold text-[22px] sm:text-[32px] md:text-[42px] lg:fiftypixel greencolor leading-tight">
