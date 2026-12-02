@@ -382,13 +382,13 @@ export default function Home() {
             {/* </TextFadeUp> */}
 
             {/* <TextFadeUp delay={0.8}> */}
-            <Link
+            <a
               href="/projectdetail-wind"
               className="project-button bg-[#004852] mt-[15px] text-[#fff] cursor-pointer rounded-full semibold paratext  buttonpading hover:bg-[#0c3835] transition-colors duration-300"
               style={{ letterSpacing: "1px" }}
             >
               VIEW PROJECT
-            </Link>
+            </a>
             {/* </TextFadeUp> */}
           </div>
 
