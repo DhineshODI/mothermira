@@ -53,7 +53,7 @@ export const metadata = {
   },
 
   verification: {
-    google: "717c4c9d5ba552f1", 
+    google: "QwbAz1Fa9REWTIeg0x25Q_jwH-x3vHacWAoqAVCd7Fo", 
   },
 };
 
