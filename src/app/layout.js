@@ -5,6 +5,7 @@ import "./globals.css";
 import Footer from "./components/Footer";
 import SmoothScroll from "./components/SmoothScroll";
 import EnquiryModalProvider from "./components/EnquiryModalProvider";
+import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,14 +16,6 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
-// export const metadata = {
-//   title: "Built on Trust, Driven by Excellence",
-//   description: "Established in Chennai in 1994, Mother Mira Industries Limited delivers value-driven real estate through legal transparency, quality infrastructure, and customer-focused development. We create secure, future-ready spaces designed for comfortable living and lasting value.",
-//   icons: {
-//     icon: "/images/favicon.png",
-//   },
-// };
 
 export const metadata = {
   title: "Built on Trust, Driven by Excellence | Mother Mira",
@@ -75,6 +68,20 @@ export default function RootLayout({ children }) {
             </SmoothScroll>
           </EnquiryModalProvider>
         </body>
+
+        <Script
+          id="gtm-script"
+          src="https://www.googletagmanager.com/gtm.js?id=G-CEPR2C9L46"
+          strategy="afterInteractive"
+        />
+        <Script id="gtag-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-CEPR2C9L46');
+          `}
+        </Script>
       </html>
     </>
   );
