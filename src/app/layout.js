@@ -51,6 +51,10 @@ export const metadata = {
       "Creating secure, future-ready real estate with trust, transparency, and quality since 1994.",
     images: ["https://mothermira.com/images/og-image.jpg"],
   },
+
+  verification: {
+    google: "717c4c9d5ba552f1", 
+  },
 };
 
 export default function RootLayout({ children }) {
