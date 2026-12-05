@@ -1,0 +1,15 @@
+# Mother Mira
+
+> Mother Mira Industries Limited develops residential real estate in Chennai, with a focus on legal compliance, quality infrastructure, and long-term value.
+
+## Overview
+
+- [Home](https://mothermira.com/): overview of the company and its 142-villa THE WIND development in Kolapakkam; use for a concise introduction and project highlights
+
+## Company
+
+- [About Mother Mira](http://mothermira.com/aboutus/): company history, vision, mission, principles, and development strengths; use for questions about its background and approach
+
+## Projects
+
+- [Our Projects](http://mothermira.com/ourprojects/): details of THE WIND, including its Kolapakkam location, unit count, bedroom options, and site area; use for project overview questions
