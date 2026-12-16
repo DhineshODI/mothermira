@@ -583,9 +583,14 @@ background-color: #ede8d0; */
   padding-top: 130px; */
 
   padding-top: 120px;
+  padding-top: 5px;
   font-size: 140px;
   line-height: 158px;
   letter-spacing: -5px;
+}
+
+.truestedddpadding {
+  padding-top: 120px;
 }
 
 .borderbuttonexplore::before {
@@ -1186,6 +1191,21 @@ background-color: #ede8d0; */
   padding-right: 5%;
 }
 
+.seotextheading {
+  color: #004852;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 25px;
+}
+
+.seotextheading.marginbottom10 {
+  margin-bottom: 8px;
+}
+
+.seotextheading.margintop10 {
+  margin-top: 8px;
+}
+
 @media (max-width: 1900px) and (min-width: 1800px) {
   /* fonts-style */
 
@@ -1301,10 +1321,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 90px;
+    padding-top: 5px;
     font-size: 145px;
     line-height: 160px;
   }
+
+  .truestedddpadding {
+   padding-top: 90px;
+}
 
   /* fonts-style */
 
@@ -1469,11 +1493,15 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 80px;
+    padding-top: 10px;
     font-size: 120px;
     line-height: 125px;
   }
 
+
+    .truestedddpadding {
+  padding-top: 80px;
+}
   /* fonts-style */
 
   .testimonialsection {
@@ -1720,10 +1748,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 80px;
+    padding-top: 10px;
     font-size: 102px;
     line-height: 100px;
   }
+
+    .truestedddpadding {
+  padding-top: 80px;
+}
 
   /* fonts-style */
 
@@ -2103,10 +2135,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 80px;
+    padding-top: 10px;
     font-size: 102px;
     line-height: 100px;
   }
+
+    .truestedddpadding {
+    padding-top: 80px;
+}
 
   /* fonts-style */
 
@@ -2527,10 +2563,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 80px;
+    padding-top: 10px;
     font-size: 95px;
     line-height: 95px;
   }
+
+    .truestedddpadding {
+   padding-top: 80px;
+}
 
   /* fonts-style */
 
@@ -3004,10 +3044,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 70px;
+    padding-top: 10px;
     font-size: 72px;
     line-height: 60px;
   }
+
+    .truestedddpadding {
+    padding-top: 70px;
+}
 
   /* fonts-style */
 
@@ -3662,10 +3706,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 60px;
+    padding-top: 15px;
     font-size: 63px;
     line-height: 52px;
   }
+
+    .truestedddpadding {
+    padding-top: 60px;
+}
 
   /* fonts-style */
 
@@ -4382,10 +4430,14 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 56px;
+    padding-top: 15px;
     font-size: 52px;
     line-height: 40px;
   }
+
+    .truestedddpadding {
+   padding-top: 56px;
+}
 
   /* fonts-style */
 
@@ -5077,10 +5129,10 @@ background-color: #ede8d0; */
     width: 45%;
   }
 
-    .mobileoptimstats .paratext { 
+  .mobileoptimstats .paratext {
     font-size: 12px;
     line-height: 15px;
-    }
+  }
 
   .ietemratingggg .w-7 {
     width: 20px;
@@ -5269,7 +5321,7 @@ background-color: #ede8d0; */
   }
 
   .builtttonalwayshome {
-    padding-top: 30px;
+    padding-top: 10px;
     font-size: 33px;
     line-height: 30px;
     letter-spacing: -1px;
@@ -5277,6 +5329,10 @@ background-color: #ede8d0; */
       1px 0px #000000c7,
       4px 4px 10px #00000052;
   }
+
+    .truestedddpadding {
+   padding-top: 30px;
+}
 
   /* fonts-style */
 

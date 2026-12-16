@@ -83,6 +83,8 @@ export default function OurProjectsClient() {
           {/* Category Badge */}
           <div className="">
             <TextFadeLeft delay={0.1}>
+
+              <h1 className="seotextheading !text-[#fff] marginbottom10 uppercase">Ongoing Projects in Chennai</h1>
               <span className="subheadingherobanner greencolor ourprojectsss">
                 OUR PROJECTS
               </span>
@@ -91,9 +93,10 @@ export default function OurProjectsClient() {
 
           {/* Main Title */}
           <TextFadeLeft delay={0.3}>
-            <h1 className="herobannerheading text-[#fff]">
+            <h2 className="herobannerheading text-[#fff]">
               OUR SIGNATURE DEVELOPMENTS
-            </h1>
+              {/* ONGOING PROJECTS IN CHENNAI */}
+            </h2>
           </TextFadeLeft>
 
           {/* Subtle Horizontal Divider */}

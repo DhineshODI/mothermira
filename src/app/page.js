@@ -65,6 +65,8 @@ export default function Home() {
         {/* Main Title Header */}
 
         <TextFadeUp delay={0.6}>
+
+          <h1 className="uppercase seotextheading truestedddpadding">Mother Mira</h1>
           <h2 className="builtttonalwayshome greencolorss">
             Built on Trust Always
           </h2>
@@ -116,6 +118,10 @@ export default function Home() {
         {/* Bottom Hero Stats Box with Background Image Overlay */}
         <div className="relative container w-full max-w-6xl mx-auto flex flex-col justify-end p-8 sm:p-12 text-white">
           {/* Overlay Content */}
+
+        <h2 className="uppercase seotextheading !text-[#fff] margintop10">
+          trusted builders in chennai 
+        </h2>
           <div className="relative z-10 max-w-7xl mx-auto text-center flex flex-col items-center">
             {/* "Trusted 32+ Years" Counter Display */}
             <div className="flex items-baseline justify-center gap-3 mb-4 butoonconteebd">
@@ -156,9 +162,10 @@ export default function Home() {
                   Group has established a strong presence across multiple
                   sectors, built on the foundations of trust, integrity, and
                   excellence. Carrying forward this legacy, Mother Mira
-                  Industries Ltd. (MMIL) has ventured into premium real estate
-                  development with its prestigious flagship project, THE WIND,
-                  located at Kolapakkam, Chennai.
+                  Industries Ltd. (MMIL), real estate builders in Chennai has
+                  ventured into premium real estate development with its
+                  prestigious flagship project, THE WIND, located at Kolapakkam,
+                  Chennai.
                 </p>
 
                 <p className="builtontrustpara whitecolor mt-[15px] breakremove lefttttext">
@@ -292,16 +299,16 @@ export default function Home() {
         <div className="absolute imagecontenttttt w-full">
           <div className="flex flex-col justify-center items-center">
             <TextFadeDown delay={0.6}>
-              <h4 className="semibold blackcolor fiftypixel">
+              <h2 className="semibold blackcolor fiftypixel">
                 Discover value living for your
-              </h4>
+              </h2>
             </TextFadeDown>
 
             <TextFadeDown delay={0.8}>
-              <h2 className="perfecthomefont greencolor">
+              <h3 className="perfecthomefont greencolor">
                 {" "}
                 <span className="thinfont indicocolor">PERFECT </span> HOME{" "}
-              </h2>
+              </h3>
             </TextFadeDown>
           </div>
         </div>

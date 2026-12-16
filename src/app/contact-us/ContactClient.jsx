@@ -73,7 +73,6 @@ export default function ContactClient() {
 
   return (
     <>
-      <h1 className="hidden">Builders in Kundrathur</h1>
       <Header sec={"nonetranpserant"} />
       <section className="relative w-full min-h-[800px] max-h-[800px] overflow-hidden flex flex-col items-center justify-between headertop contactusbanner aboutsectionbanner ">
         <div className="absolute inset-0 -z-10 w-full h-full">
@@ -85,10 +84,12 @@ export default function ContactClient() {
         </div>
 
         <div className="pt-5 sm:pt-5 text-center z-10 px-4">
+          <h1 className="seotextheading uppercase">Contact Us</h1>
           <TextFadeUp delay={0.5} direction="left">
-            <h1 className="mainheading indicocolor">
+            <h2 className="mainheading indicocolor">
               Talk to <strong className="greencolor"> Our Team</strong>
-            </h1>
+              {/* Contact <strong className="greencolor">Us</strong> */}
+            </h2>
           </TextFadeUp>
         </div>
       </section>
@@ -102,14 +103,18 @@ export default function ContactClient() {
           <div className="space-y-6">
             <div className="marginnnnbotoomfooter">
               <TextFadeUp delay={0.15} direction="left">
+                <h2 className="seotextheading marginbottom10 uppercase">
+                  Builders in Kundrathur
+                </h2>
                 <p className="subheadingtext uppercase blackcolor">
                   Mother Mira
+                  {/* Builders in Kundrathur */}
                 </p>
               </TextFadeUp>
               <TextFadeUp delay={0.15} direction="left">
-                <h2 className="mainheading indicocolor uppercase">
+                <h3 className="mainheading indicocolor uppercase">
                   Get In <strong className="greencolor"> Touch</strong>
-                </h2>
+                </h3>
               </TextFadeUp>
             </div>
             <TextFadeUp delay={0.15} direction="left">

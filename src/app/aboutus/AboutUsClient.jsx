@@ -99,10 +99,12 @@ export default function AboutUsClient() {
         </div>
 
         <div className="pt-5 sm:pt-5 text-center z-10 px-4">
+          <h1 className="seotextheading uppercase">About MotherMira</h1>
           <TextFadeUp delay={0.15} direction="left">
-            <h1 className="mainheading indicocolor">
+            <h2 className="mainheading indicocolor">
               The Mother Mira<strong className="greencolor"> Legacy</strong>
-            </h1>
+              {/* About<strong className="greencolor"> MotherMira</strong> */}
+            </h2>
           </TextFadeUp>
         </div>
       </section>
@@ -121,13 +123,14 @@ export default function AboutUsClient() {
         <div className="z-10 container max-w-7xl mx-auto text-center flex flex-col items-center">
           {/* Title */}
           <TextFadeUp delay={0.15} direction="down">
-            <h2 className="secondheading greencolor">
+            <h2 className="seotextheading uppercase"> Chennai Reputed Builders</h2>
+            <h3 className="secondheading greencolor">
               The Story of <strong> MOTHER MIRA </strong>
-            </h2>
+            </h3>
           </TextFadeUp>
 
           {/* Description Paragraphs */}
-          <div className="space-y-6 max-w-4xl aboutmothermiraaasec">
+          {/* <div className="space-y-6 max-w-4xl aboutmothermiraaasec">
             <TextFadeUp delay={0.15} direction="down">
               <p className="blackcolor paratext ">
                 Mother Mira Industries Limited (MMIL) was established in Chennai
@@ -136,6 +139,37 @@ export default function AboutUsClient() {
                 presence in Chennai&apos;s real estate market, developing villa
                 and plotted projects in strategic locations positioned for
                 long-term appreciation across emerging growth corridors.
+              </p>
+            </TextFadeUp>
+
+            <TextFadeUp delay={0.15} direction="down">
+              <p className="blackcolor paratext ">
+                Our developments begin with strategic land selection in areas
+                supported by infrastructure growth, connectivity, and clear
+                development fundamentals. Every project is backed by clear title
+                and regulatory compliance before execution.
+              </p>
+            </TextFadeUp>
+
+            <TextFadeUp delay={0.15} direction="down">
+              <p className="blackcolor paratext ">
+                With strong emphasis on construction quality, material
+                standards, and structured planning, our communities are built
+                for durability, legal strength, and long-term asset value.
+              </p>
+            </TextFadeUp>
+          </div> */}
+
+          <div className="space-y-6 max-w-4xl aboutmothermiraaasec">
+            <TextFadeUp delay={0.15} direction="down">
+              <p className="blackcolor paratext ">
+                Mother Mira Industries Limited (MMIL), one of chennai reputed
+                builders was established in Chennai in 1994 as a diversified
+                enterprise with long-term asset interests. Over the past decade,
+                the company has built a focused presence in Chennai’s real
+                estate market, developing villa and plotted projects in
+                strategic locations positioned for long-term appreciation across
+                emerging growth corridors.
               </p>
             </TextFadeUp>
 
@@ -256,7 +290,7 @@ export default function AboutUsClient() {
 
       <section className="relative w-full min-h-[900px] py-16 sm:py-24 px-4 sm:px-8 lg:px-16 flex items-center overflow-hidden bg-[#f4f3e8] foundervoicesection">
         <div className="absolute top-4 left-1/2 -translate-x-1/2 w-full text-center select-none pointer-events-none z-10">
-          <h1 className="foundersvoicetext">FOUNDER&apos;S VOICE</h1>
+          <h2 className="foundersvoicetext">FOUNDER&apos;S VOICE</h2>
         </div>
 
         <div className="absolute right-0 top-0 bottom-0 w-full h-full z-0">

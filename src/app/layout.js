@@ -18,18 +18,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Built on Trust, Driven by Excellence | Mother Mira",
+  title: "Mother Mira | Real Estate Builders in Chennai for Villas",
   description:
-    "Established in Chennai in 1994, Mother Mira Industries Limited delivers value-driven real estate through legal transparency, quality infrastructure, and customer-focused development. We create secure, future-ready spaces designed for comfortable living and lasting value.",
+    "Mother Mira, trusted builders in Chennai, creates secure gated villa communities built on transparency and quality, with lasting value for every family.",
 
   icons: {
     icon: "/images/favicon.png",
   },
 
   openGraph: {
-    title: "Built on Trust, Driven by Excellence | Mother Mira",
+    title: "Mother Mira | Real Estate Builders in Chennai for Villas",
     description:
-      "Established in Chennai in 1994, Mother Mira Industries Limited delivers value-driven real estate through legal transparency, quality infrastructure, and customer-focused development. We create secure, future-ready spaces designed for comfortable living and lasting value.",
+      "Mother Mira, trusted builders in Chennai, creates secure gated villa communities built on transparency and quality, with lasting value for every family.",
     url: "https://mothermira.com/",
     siteName: "Mother Mira Industries Limited",
     images: [
@@ -46,14 +46,14 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Built on Trust, Driven by Excellence | Mother Mira",
+    title: "Mother Mira | Real Estate Builders in Chennai for Villas",
     description:
-      "Creating secure, future-ready real estate with trust, transparency, and quality since 1994.",
+      "Mother Mira, trusted builders in Chennai, creates secure gated villa communities built on transparency and quality, with lasting value for every family.",
     images: ["https://mothermira.com/images/og-image.jpg"],
   },
 
   verification: {
-    google: "QwbAz1Fa9REWTIeg0x25Q_jwH-x3vHacWAoqAVCd7Fo", 
+    google: "QwbAz1Fa9REWTIeg0x25Q_jwH-x3vHacWAoqAVCd7Fo",
   },
 };
 

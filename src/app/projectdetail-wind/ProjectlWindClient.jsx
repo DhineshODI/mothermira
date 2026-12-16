@@ -147,8 +147,6 @@ export default function ProjectlWindClient() {
     // ENTERTAIMENT: [],
   };
 
-
-
   const tabs = [
     "MEDICAL FACILITIES",
     "EDUCATIONAL INSTITUTIONS",
@@ -215,6 +213,11 @@ export default function ProjectlWindClient() {
 
         {/* 3. Bottom Content Box */}
         <div className="container w-full max-w-7xl mx-auto pb-22 sm:pb-22 z-10">
+          <TextFadeLeft delay={0.5}>
+            <h1 className="seotextheading !text-[#fff] mt-[10px] mb-[10px] uppercase">
+              Villas in Porur
+            </h1>
+          </TextFadeLeft>
           {/* Category Badge */}
           <TextFadeLeft delay={0.2}>
             <div className="">
@@ -244,9 +247,9 @@ export default function ProjectlWindClient() {
 
           {/* Main Title */}
           <TextFadeLeft delay={0.5}>
-            <h1 className="herobannerheading text-[#fff] mt-[10px]">
+            <h2 className="herobannerheading text-[#fff] mt-[10px]">
               WELCOME TO THE WIND
-            </h1>
+            </h2>
           </TextFadeLeft>
 
           {/* Subtle Horizontal Divider */}

@@ -68,16 +68,17 @@ export default function ProjectDetailIntro() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12 leftsidesectionflexxxs">
           {/* Left Area: Title & Description */}
           <div className="lg:col-span-8 space-y-4 newsectionlogoupdate">
-            <TextFadeUp delay={0.15} className="neeeeeee" >
+            <TextFadeUp delay={0.15} className="neeeeeee">
+              <h2 className="seotextheading marginbottom10 uppercase">Gated Community Villas in Porur</h2>
               <p className="subheadingtext uppercase blackcolor mb-0">
                 EXPERIENCE THE SMART
               </p>
 
               {/* Title with Logo */}
               <div className="flex flex-wrap items-center gap-4 flexxxxdeirection">
-                <h2 className="secondheading greencolor leading-[100%]">
+                <h3 className="secondheading greencolor leading-[100%]">
                   <strong>VALUE LIVING</strong>
-                </h2>
+                </h3>
                 <div className="relative w-[135px] h-[100px] newprojectdetaillogo">
                   <img
                     src="/images/thewindnewlogo.png"
@@ -92,12 +93,12 @@ export default function ProjectDetailIntro() {
             <div className="space-y-3 pt-2 max-w-4xl">
               <TextFadeUp delay={0.15}>
                 <p className="blackcolor paratext">
-                  The Wind is a premium gated villa community located in
-                  Chennai&apos;s rapidly developing Porur-Kolapakkam corridor.
-                  Designed for smart value living, the project combines peaceful
-                  surroundings, organized infrastructure, and strong
-                  connectivity within a thoughtfully planned residential
-                  environment.
+                  The Wind is a premium gated community villas in Porur for
+                  sale. It is located in Chennai’s rapidly developing
+                  Porur-Kolapakkam corridor. Designed for smart value living,
+                  the project combines peaceful surroundings, organized
+                  infrastructure, and strong connectivity within a thoughtfully
+                  planned residential environment.
                 </p>
               </TextFadeUp>
               <TextFadeUp delay={0.11}>
@@ -117,7 +118,11 @@ export default function ProjectDetailIntro() {
           {/* Right Area: Stats Column */}
           <div className="lg:col-span-4 grid grid-cols-2 lg:flex lg:flex-col justify-center gap-x-2 sm:gap-x-4 gap-y-6 lg:space-y-5 lg:pl-8 statscolumnss">
             {stats.map((stat, index) => (
-              <TextFadeRight key={index} delay={index * 0.15} className="mobileoptimstats">
+              <TextFadeRight
+                key={index}
+                delay={index * 0.15}
+                className="mobileoptimstats"
+              >
                 <div className="border-b-0 lg:border-b border-[#004852]/15 pb-0 lg:pb-5">
                   <div className="flex flex-wrap items-baseline gap-x-1">
                     <span className="semibold text-[22px] sm:text-[32px] md:text-[42px] lg:fiftypixel greencolor leading-tight">
